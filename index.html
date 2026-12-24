@@ -95,8 +95,10 @@
   .news-when .dot{width:5px;height:5px;border-radius:50%;background:var(--teal)}
   h3.news-h{font-size:20px;line-height:1.35;font-weight:700;letter-spacing:-.01em;margin:0 0 8px}
   .news-body{margin:0 0 8px;font-size:15px;color:var(--ink2)}
-  .news-angle{margin:0 0 10px;font-size:14px;color:var(--ink);background:var(--sand);border-inline-start:3px solid var(--teal);
-              padding:10px 12px;border-radius:10px}
+  .news-angle{margin:0 0 10px;font-size:15px;line-height:1.7;color:var(--ink);background:#fff;border:1px solid var(--hair);
+              border-inline-start:4px solid var(--teal);padding:14px;border-radius:12px}
+  .angle-tag{display:inline-block;font-size:11px;letter-spacing:.06em;color:#2f5c51;background:#eaf3f0;
+             padding:3px 9px;border-radius:999px;margin-inline-end:8px;vertical-align:2px;font-weight:700}
   .news-src{font-size:12px;color:var(--ink3)}
   .news-src a{color:var(--ink3);text-underline-offset:2px}
   .game-head{display:flex;align-items:center;gap:10px;margin:22px 0 0}
@@ -124,7 +126,7 @@
 </div>
 <script>
 
-const NEWS = [{"id":"2026-12-24-e1","window":"evening","at":"2026-12-24T23:50:00+02:00","head":"الزمالك يرجع لطريق الانتصارات بفوز صغير على طلائع الجيش","body":"الزمالك كسب طلائع الجيش ١–٠ على استاد هيئة قناة السويس في الإسماعيلية، في الجولة ١٢ من الدوري المصري الممتاز. الفوز رجّع الفريق الأبيض لطريق الانتصارات بعد سلسلة نتائج مش مستقرة.","angle":"نفس الجولة شافت المصري البورسعيدي وهو يكسب الجونة ٥–٢، وبيراميدز يسقط في تعادل سلبي مع سموحة — أول مرة يفقد نقاط في الموسم ده. يعني القمة اتقرّبت من تحت من غير ما حد يكسبها.","source":{"name":"اليوم السابع","url":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},"facts":[{"check":"الزمالك يفوز على طلائع الجيش 1-0","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"استاد هيئة قناة السويس بالإسماعيلية","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"ليعود الفريق الأبيض إلى طريق الانتصارات","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"الجونة بنتيجة 5-2","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"ليفقد الفريق السماوى أول نقطتين في الدورى هذا الموسم","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"}]}];
+const NEWS = [{"id":"2026-12-24-e1","window":"evening","at":"2026-12-24T23:50:00+02:00","head":"الزمالك يفوز على طلائع الجيش بهدف نظيف في الإسماعيلية","body":"الزمالك كسب طلائع الجيش ١–٠ على استاد هيئة قناة السويس في الإسماعيلية، في الجولة ١٢ من الدوري المصري الممتاز.","angle":"نفس الجولة: المصري البورسعيدي كسب الجونة ٥–٢، وبيراميدز تعادل سلبياً مع سموحة على استاد برج العرب. السؤال اللي الجولة الجاية هتجيب عليه إجابة: مين هيلحق ببيراميدز الأول؟","source":{"name":"اليوم السابع","url":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},"facts":[{"check":"الزمالك يفوز على طلائع الجيش 1-0","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"استاد هيئة قناة السويس بالإسماعيلية","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"ليعود الفريق الأبيض إلى طريق الانتصارات","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"الجونة بنتيجة 5-2","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"},{"check":"ليفقد الفريق السماوى أول نقطتين في الدورى هذا الموسم","src":"https://www.youm7.com/story/2026/12/23/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7666662"}]}];
 function arNum(n){ return String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[Number(d)]); }
 function arTime(iso){
   const d = new Date(iso);
@@ -145,7 +147,7 @@ function renderNews(){
       <div class="news-when"><span class="dot"></span><span>${arTime(it.at)}</span></div>
       <h3 class="news-h">${it.head}</h3>
       <p class="news-body">${it.body}</p>
-      ${it.angle ? `<p class="news-angle">${it.angle}</p>` : ''}
+      ${it.angle ? `<p class="news-angle"><span class="angle-tag">قراءة</span>${it.angle}</p>` : ''}
       <div class="news-src">المصدر: <a href="${it.source.url}" target="_blank" rel="noopener">${it.source.name}</a></div>
     </article>`).join('');
 }
@@ -154,7 +156,7 @@ const BANK = DATA.BANK, NEWS_DATE = DATA.NEWS_DATE, CHECKED = DATA.CHECKED;
 
 const T = {
   ar: { dir:'rtl', brand:'كورة النهاردة', fact:'أخبار كورة ولعبة أسئلة',
-    intro:'أخبار كورة مصر والعالم بأسلوبنا، وتحتهم تلات أسئلة كل يوم. نفس الأسئلة لكل اللاعبين، وأسئلة جديدة بعد نص الليل بتوقيت القاهرة. اكتب إجابتك بإيدك، والجواب النادر بيديك نقاط أكتر.',
+    intro:'أخبار كورة مصر والعالم كل يوم، بأسلوبنا ومن مصادر بنفتحها. وتحت الأخبار لعبة: تلات أسئلة عن كورة العالم، نفسها لكل اللاعبين، جديدة بعد نص الليل بتوقيت القاهرة.',
     q:(n)=>`سؤال ${n} من ٣`, ph:'اكتب إجابتك هنا', ok:'تأكيد', next:'السؤال اللي بعده', finish:'شوف نتيجتك',
     correct:'صح', wrong:'غلط', answer:'الإجابة', points:'نقطة', source:'المصدر', score:'نتيجتك', of:'من',
     streak:'سلسلة أيام', best:'أحسن سلسلة', streakShort:'سلسلة', share:'انسخ النتيجة', copy:'تم النسخ',
@@ -163,7 +165,7 @@ const T = {
     checked:'كل سؤال متحقق من مصدره في {date}.',
     offline:'الصفحة ثابتة، مفيش سيرفر ولا حساب. النتيجة والسلسلة محفوظين على جهازك.' },
   en: { dir:'ltr', brand:'Kora Today', fact:'Football news and a quiz',
-    intro:'Egyptian and world football news in our own words, and three questions underneath it. The same three for everyone, new every day just after midnight Cairo time. Type your answer; the rarer it is, the more points it carries.',
+    intro:'Egyptian and world football news every day, in our own words from sources we open ourselves. Underneath it, a game: three questions about world football, the same for everyone, new after midnight Cairo time.',
     q:(n)=>`Question ${n} of 3`, ph:'Type your answer', ok:'Check', next:'Next question', finish:'See your score',
     correct:'Correct', wrong:'Not this time', answer:'Answer', points:'points', source:'Source', score:'Your score', of:'of',
     streak:'Day streak', best:'Best streak', streakShort:'streak', share:'Copy result', copy:'Copied',
