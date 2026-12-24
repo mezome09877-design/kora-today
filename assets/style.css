@@ -62,3 +62,6 @@ body{background:var(--sand);color:var(--ink);font-family:var(--arab);font-size:1
 .foot-small{font-size:12px}
 .back{margin:18px 0 0;font-size:14px}
 .back a{color:var(--ink2)}
+
+.foot .qlink{color:#2f5c51;font-weight:700;text-decoration:none}
+.foot .qlink:hover{text-decoration:underline}
