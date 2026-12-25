@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mezome09877-design.github.io/kora-today/sitemap.xml
